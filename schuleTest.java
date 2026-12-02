@@ -35,4 +35,5 @@ public class schuleTest
         Internat.printSchule();
         assertEquals(1, Internat.getSchueler());
     }
+
 }
