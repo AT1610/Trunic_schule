@@ -1,0 +1,21 @@
+#BlueJ class context
+#Wed Dec 02 00:22:44 CET 2026
+comment0.target=Schule
+comment1.target=Schule()
+comment10.target=void printSchule()
+comment10.text=\r\n       Print Methode\r\n       Schule\: name - schueler Sch\u00FCler - ganztags\r\n       Schule\: Gymnasium - 800 Sch\u00FCler - Ganztagsschule\r\n       Schule\: Volksschule - 250 Sch\u00FCler - Halbtagsschule\r\n
+comment2.params=name schueler
+comment2.target=Schule(java.lang.String, int)
+comment3.params=name schueler ganztags
+comment3.target=Schule(java.lang.String, int, boolean)
+comment4.target=java.lang.String getName()
+comment5.target=int getSchueler()
+comment6.target=boolean getGanztags()
+comment7.params=name
+comment7.target=void setName(java.lang.String)
+comment8.params=schueler
+comment8.target=void setSchueler(int)
+comment8.text=\r\n     Sch\u00FCleranzahl zwischen 1 und 5000\r\n
+comment9.params=ganztags
+comment9.target=void setGanztags(boolean)
+numComments=11
